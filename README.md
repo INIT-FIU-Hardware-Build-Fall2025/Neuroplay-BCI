@@ -46,5 +46,7 @@ BioAmp EXG Pill → Arduino → Python ML Interpreter → TCP Socket → Raspber
 
 ## 👩‍🚀 Team & Vision
 
+Jonathan Power
+
 NeuroPlay is built to make neurotechnology fun, accessible, and empowering for students and creators.
 Using affordable hardware and approachable ML, we turn brainwaves into real-world actions.
