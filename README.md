@@ -6,7 +6,7 @@
 Control a robot car **with your brain** using EEG signals, machine learning, and real-time robotics.  
 This project combines **biosignal processing**, **ML classification**, and **embedded systems** into one cohesive, magical experience.
 
-## What This Project Does
+## What This Project Does 
 
 NeuroPlay reads EEG signals from the **BioAmp EXG Pill**, detects mental states like   
 **🟢 focus**, **🔴 unfocus**, and ** blinks**,  
